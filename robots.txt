@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://dgvideomaker.douglas-vmaker.workers.dev/sitemap.xml
+
+# Sitemap and crawl access for public DG Videomaker pages.
